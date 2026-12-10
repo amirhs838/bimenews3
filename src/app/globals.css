@@ -263,8 +263,8 @@
 
 /* ============ Breaking news badge ============ */
 .breaking-badge {
-  /* exact header chrome color — same var consumed by site-header/site-footer */
-  background: var(--header-footer-bg);
+  /* title color of the featured news item (hero card h2) — requested swap */
+  background: #08328c;
   color: #fff;
   padding: 8px 18px;
   font-weight: 700;
